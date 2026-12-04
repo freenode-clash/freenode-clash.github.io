@@ -124,9 +124,9 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 如何配置混淆以应对封锁升级？</h5></div>
+    <div class="panel-heading"><h5>Sing-box 如何安装？</h5></div>
     <div class="panel-body">
-        选择合适的混淆方式，如 tls1.2_ticket_auth，可模拟正常 HTTPS 流量。合理搭配协议和混淆参数，可有效降低被 DPI 检测和封锁的风险，提高节点长期稳定性。<hr />    </div>
+        Sing-box 支持多平台，包括 Windows、Linux、macOS 和 Android。可从官方 GitHub 页面下载预编译版本或通过命令行安装。配置文件采用 JSON 格式，兼容多种协议配置。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Quantumult X 的自动策略组如何工作？</h5></div>
@@ -134,24 +134,9 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
         Quantumult X 的自动策略组可根据延迟、可用性或测速结果自动选择最优节点，用户无需手动切换。可在策略组设置中开启“延迟优先”或“可用性优先”模式以优化体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Shadowrocket 的节点测速如何优化连接？</h5></div>
-    <div class="panel-body">
-        Shadowrocket 测试节点延迟和丢包率，并根据结果排序策略组节点。延迟低的节点优先使用，可保证网页浏览、视频播放和游戏连接速度和稳定性，提高整体网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>VMess AEAD 加密为何适合高封锁环境？</h5></div>
     <div class="panel-body">
         AEAD 加密可防止数据篡改和流量特征泄露，降低被检测风险。在高封锁网络中，保证节点可用性和连接稳定性，同时提升数据传输安全性，确保长期安全访问。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 是否支持订阅自动更新？</h5></div>
-    <div class="panel-body">
-        是的，WinXray 支持定时订阅更新。用户可在设置中开启自动更新周期（如每天或每小时），程序会自动下载新节点并替换旧配置，确保使用最新的线路资源。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS + XTLS 模式能在移动网络下提高稳定性吗？</h5></div>
-    <div class="panel-body">
-        可以。XTLS 降低加密开销，减少握手次数，适合移动网络高延迟或不稳定环境。结合策略组和多出口节点，可提升连接稳定性和访问速度。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Matsuri 支持订阅更新吗？</h5></div>
@@ -159,19 +144,34 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
         支持。Matsuri 内置订阅更新模块，可自动检测链接变化并定期刷新节点。用户还可手动点击更新按钮同步最新配置，保持网络连接的可用性与速度。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>如何优化 Clash 的 DNS 设置？</h5></div>
+    <div class="panel-heading"><h5>VLESS + XTLS 模式能在移动网络下提高稳定性吗？</h5></div>
     <div class="panel-body">
-        在 Clash 中使用自定义 DNS 可以加快域名解析速度。建议使用 doh（DNS over HTTPS）或 dot（DNS over TLS）配置方式，既能提升速度，也能保护隐私防止 DNS 泄露。<hr />    </div>
+        可以。XTLS 降低加密开销，减少握手次数，适合移动网络高延迟或不稳定环境。结合策略组和多出口节点，可提升连接稳定性和访问速度。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 如何安装？</h5></div>
+    <div class="panel-heading"><h5>SSR 如何配置混淆以应对封锁升级？</h5></div>
     <div class="panel-body">
-        Sing-box 支持多平台，包括 Windows、Linux、macOS 和 Android。可从官方 GitHub 页面下载预编译版本或通过命令行安装。配置文件采用 JSON 格式，兼容多种协议配置。<hr />    </div>
+        选择合适的混淆方式，如 tls1.2_ticket_auth，可模拟正常 HTTPS 流量。合理搭配协议和混淆参数，可有效降低被 DPI 检测和封锁的风险，提高节点长期稳定性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 是否支持订阅自动更新？</h5></div>
+    <div class="panel-body">
+        是的，WinXray 支持定时订阅更新。用户可在设置中开启自动更新周期（如每天或每小时），程序会自动下载新节点并替换旧配置，确保使用最新的线路资源。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>SSR 的混淆方式如何选择最合适？</h5></div>
     <div class="panel-body">
-        根据网络环境选择适合的混淆方式，如 tls1.2_ticket_auth 模拟 HTTPS 流量，可隐藏真实特征。结合协议插件使用，可以提高抗封锁能力和节点可用性。    </div>
+        根据网络环境选择适合的混淆方式，如 tls1.2_ticket_auth 模拟 HTTPS 流量，可隐藏真实特征。结合协议插件使用，可以提高抗封锁能力和节点可用性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Shadowrocket 的节点测速如何优化连接？</h5></div>
+    <div class="panel-body">
+        Shadowrocket 测试节点延迟和丢包率，并根据结果排序策略组节点。延迟低的节点优先使用，可保证网页浏览、视频播放和游戏连接速度和稳定性，提高整体网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>如何优化 Clash 的 DNS 设置？</h5></div>
+    <div class="panel-body">
+        在 Clash 中使用自定义 DNS 可以加快域名解析速度。建议使用 doh（DNS over HTTPS）或 dot（DNS over TLS）配置方式，既能提升速度，也能保护隐私防止 DNS 泄露。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -213,16 +213,16 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/news/article-322160.htm" title="突破网络封锁：科学上网工具选购与使用全攻略">突破网络封锁：科学上网工具选购与使用全攻略</a><hr /></li>
-                        <li class="py-2"><a href="/news/article-315135.htm" title="2019年科学上网完全指南：方法、工具与实用技巧">2019年科学上网完全指南：方法、工具与实用技巧</a><hr /></li>
-                        <li class="py-2"><a href="/news/article-325677.htm" title="从新手到王者：一篇读懂《clash2游戏》的生存法则与进阶秘籍">从新手到王者：一篇读懂《clash2游戏》的生存法则与进阶秘籍</a><hr /></li>
-                        <li class="py-2"><a href="/news/article-316015.htm" title="深度解析Shadowrocket翻墙失败原因及高效解决方案">深度解析Shadowrocket翻墙失败原因及高效解决方案</a><hr /></li>
-                        <li class="py-2"><a href="/news/article-312504.htm" title="华为手机安装Clash全攻略：从零开始掌握科学上网技巧">华为手机安装Clash全攻略：从零开始掌握科学上网技巧</a><hr /></li>
-                        <li class="py-2"><a href="/news/article-312943.htm" title="突破地域限制：手把手教你用Clash解锁网易云音乐全攻略">突破地域限制：手把手教你用Clash解锁网易云音乐全攻略</a><hr /></li>
-                        <li class="py-2"><a href="/news/article-323918.htm" title="从零到一：在H3C设备上部署Clash的完整实战指南与深度思考">从零到一：在H3C设备上部署Clash的完整实战指南与深度思考</a><hr /></li>
-                        <li class="py-2"><a href="/news/article-312066.htm" title="电视无法打开Clash？详细故障排查与解决方案大解析">电视无法打开Clash？详细故障排查与解决方案大解析</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-20-clash-verge-rev-github.htm" title="免费Clash节点 | 11月20日22.5M/S|免费Singbox节点/Clash节点/V2ray节点/Trojan节点/SSR节点/Shadowrocket节点节点推荐，安卓机场梯子购买推荐">免费Clash节点 | 11月20日22.5M/S|免费Singbox节点/Clash节点/V2ray节点/Trojan节点/SSR节点/Shadowrocket节点节点推荐，安卓机场梯子购买推荐</a><hr /></li>
-                        <li class="py-2"><a href="/news/article-325238.htm" title="跨越边界，自由探索：一加科学上网全面指南与深度解析">跨越边界，自由探索：一加科学上网全面指南与深度解析</a><hr /></li>
+                        <li class="py-2"><a href="/news/article-319526.htm" title="全面解析：如何高效解决Vmess协议连接速度慢的难题">全面解析：如何高效解决Vmess协议连接速度慢的难题</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-30-clash-node-daily-updates.htm" title="免费Clash节点 | 11月30日22.7M/S|免费V2ray节点/Singbox节点/Trojan节点/Clash节点/Shadowrocket节点/SSR节点节点推荐，安卓机场梯子购买推荐">免费Clash节点 | 11月30日22.7M/S|免费V2ray节点/Singbox节点/Trojan节点/Clash节点/Shadowrocket节点/SSR节点节点推荐，安卓机场梯子购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/news/article-310291.htm" title="突破网络边界：全面解析V2Ray节点加速的终极指南">突破网络边界：全面解析V2Ray节点加速的终极指南</a><hr /></li>
+                        <li class="py-2"><a href="/news/article-310717.htm" title="数字时代的网络自由之路：一份关于科学上网的深度指南与真诚思考">数字时代的网络自由之路：一份关于科学上网的深度指南与真诚思考</a><hr /></li>
+                        <li class="py-2"><a href="/news/article-317327.htm" title="突破网络限制：V2Ray终极性能优化全攻略">突破网络限制：V2Ray终极性能优化全攻略</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-meta-github-2026-11-29.htm" title="免费Clash节点 | 11月29日18.7M/S|免费Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点节点推荐，安卓机场梯子购买推荐">免费Clash节点 | 11月29日18.7M/S|免费Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点节点推荐，安卓机场梯子购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/news/article-311246.htm" title="科学上网：什么是它，为什么它对你至关重要，以及如何高效使用">科学上网：什么是它，为什么它对你至关重要，以及如何高效使用</a><hr /></li>
+                        <li class="py-2"><a href="/news/article-313827.htm" title="深入解析Clash梯子云游：从入门到精通的全面指南">深入解析Clash梯子云游：从入门到精通的全面指南</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-stash-2026-11-27.htm" title="免费Clash节点 | 11月27日22.1M/S|免费Trojan节点/V2ray节点/Singbox节点/SSR节点/Clash节点/Shadowrocket节点节点推荐，安卓机场梯子购买推荐">免费Clash节点 | 11月27日22.1M/S|免费Trojan节点/V2ray节点/Singbox节点/SSR节点/Clash节点/Shadowrocket节点节点推荐，安卓机场梯子购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/news/article-321282.htm" title="V2Ray连接设备上限详解：优化与解决方案">V2Ray连接设备上限详解：优化与解决方案</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -234,7 +234,10 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">4</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+            </li>
+                        <li class="py-2">
+                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
